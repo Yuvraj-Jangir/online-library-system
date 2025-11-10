@@ -1,0 +1,10 @@
+.browse-books {
+    text-align: center;
+    padding: 30px;
+}
+
+.book-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}

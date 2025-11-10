@@ -1,0 +1,33 @@
+.book-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 15px;
+    width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.book-card h3 {
+    margin-bottom: 12px;
+    color: #1e90ff;
+}
+
+.book-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #104e8b;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.book-card a:hover {
+    color: #ff7f50;
+}
